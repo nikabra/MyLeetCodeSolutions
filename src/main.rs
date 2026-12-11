@@ -1,11 +1,9 @@
 
-mod exercise005;
-mod exercise036;
-pub mod exercise10;
+mod exercise060;
 
-use crate::exercise10::solution::Solution;
+use crate::exercise060::solution::*;
 
 fn main() {
-    let sol = Solution::is_match("ccbab".to_string(), "a*a*..ba*".to_string());
+    let sol = Solution::get_permutation(3, 4);
     println!("Sol: {}", sol);
 }
